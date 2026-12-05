@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>first time on earth. (FTOE) — Drop 01 Showcase</title>
+  <meta name="description" content="first time on earth. (FTOE) — Contemporary heavyweight streetwear showcase. Drop 01: they act like you can't lose a few games and still win the championship." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="announcement-track">
+      <span>DROP 01 — FIRST TIME ON EARTH.</span>
+      <span class="dot">•</span>
+      <span>ARCHIVAL BRAND SHOWCASE</span>
+      <span class="dot">•</span>
+      <span>"THEY ACT LIKE YOU CAN'T LOSE A FEW GAMES AND STILL WIN THE CHAMPIONSHIP."</span>
+      <span class="dot">•</span>
+      <span>LOOKBOOK &amp; GARMENT PREVIEW</span>
+    </div>
+  </div>
+
+  <!-- Minimalist Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <nav class="nav-left" aria-label="Primary Navigation">
+        <a href="#collection">Collection</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#manifesto">Manifesto</a>
+        <a href="#details">Craft</a>
+      </nav>
+
+      <a href="#top" class="brand-center" aria-label="FTOE Home">
+        <img src="LOGO.png" alt="FTOE Monogram" class="brand-logo-img" />
+      </a>
+
+      <div class="nav-right">
+        <span class="showcase-pill">DROP 01 / PREVIEW</span>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#collection">Collection</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="#manifesto">Manifesto</a>
+      <a href="#details">Craft</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Immersive Editorial Hero -->
+    <section class="hero" aria-label="Campaign Hero">
+      <div class="hero-slides" id="heroSlides">
+        <div class="hero-slide is-active">
+          <img src="assets/IMG_7887.JPG" alt="Four models wearing FTOE black and white boxy tees" />
+        </div>
+        <div class="hero-slide">
+          <img src="other assets/IMG_7938.JPG" alt="Two FTOE models showing Obsidian back print" />
+        </div>
+        <div class="hero-slide">
+          <img src="other assets/IMG_7840.jpeg" alt="FTOE models by the pool table wearing white tees" />
+        </div>
+        <div class="hero-slide">
+          <img src="assets/IMG_7943.jpeg" alt="Close-up editorial portrait in FTOE black tees" />
+        </div>
+      </div>
+      <div class="hero-scrim"></div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">SEASON 01 — DEBUT CAPSULE</p>
+        <p class="hero-quote">
+          “they act like you can’t lose a few games and still win the championship.”
+        </p>
+        <div class="hero-actions">
+          <a href="#collection" class="btn btn-light">Explore The Pieces</a>
+          <a href="#lookbook" class="btn btn-outline-light">View Lookbook</a>
+        </div>
+      </div>
+
+      <div class="hero-controls" aria-label="Hero slide controls">
+        <button class="hero-dot is-active" data-slide="0" aria-label="Slide 1"></button>
+        <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+        <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+        <button class="hero-dot" data-slide="3" aria-label="Slide 4"></button>
+      </div>
+    </section>
+
+    <!-- Quick-Access Pill Bar (Richboyz-inspired) -->
+    <section class="pill-strip" aria-label="Quick Filters">
+      <div class="container pill-strip-inner">
+        <span class="pill-label">Featured</span>
+        <div class="pill-group" role="tablist" aria-label="Filter collection">
+          <button class="pill is-active" data-filter="all" role="tab" aria-selected="true">All Pieces</button>
+          <button class="pill" data-filter="black" role="tab" aria-selected="false">Obsidian Black</button>
+          <button class="pill" data-filter="white" role="tab" aria-selected="false">Bone White</button>
+          <button class="pill" data-filter="front" role="tab" aria-selected="false">Front Wordmark</button>
+          <button class="pill" data-filter="back" role="tab" aria-selected="false">Back Statement</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection Showcase (No Cart / No Ordering) -->
+    <section class="collection-section" id="collection">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">DROP 01 GARMENTS</p>
+            <h2 class="section-title">The Debut Tees</h2>
+          </div>
+          <p class="section-note">
+            Two colorways. Boxy heavyweight silhouette. Showcase preview only.
+          </p>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Card 1: Obsidian Black -->
+          <article class="product-card" data-color="black" data-views="front back">
+            <div class="product-media">
+              <div class="product-badge">01 / OBSIDIAN</div>
+              <img
+                src="shirts/close/IMG_5186.png"
+                alt="FTOE Championship Boxy Tee in Obsidian Black - Front"
+                class="product-img is-visible"
+                data-view="front"
+              />
+              <img
+                src="shirts/close/IMG_5191.png"
+                alt="FTOE Championship Boxy Tee in Obsidian Black - Back"
+                class="product-img"
+                data-view="back"
+              />
+              <img
+                src="other assets/IMG_7936.JPG"
+                alt="FTOE Championship Boxy Tee in Obsidian Black - On Model"
+                class="product-img product-img-cover"
+                data-view="model"
+              />
+              <div class="view-switcher" aria-label="Switch garment angle">
+                <button class="view-btn is-active" data-target="front">Front</button>
+                <button class="view-btn" data-target="back">Back</button>
+                <button class="view-btn" data-target="model">On Model</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <h3>Championship Boxy Tee — Obsidian</h3>
+                <span class="product-tag">Showcase</span>
+              </div>
+              <p class="product-desc">
+                Heavyweight dropped-shoulder tee featuring the signature <em>first time on earth.</em> chest print and italic championship manifesto on the back.
+              </p>
+              <button class="inspect-btn" data-product="obsidian">Inspect Garment &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Card 2: Bone White -->
+          <article class="product-card" data-color="white" data-views="front back">
+            <div class="product-media">
+              <div class="product-badge">02 / BONE</div>
+              <img
+                src="shirts/close/IMG_5193.png"
+                alt="FTOE Championship Boxy Tee in Bone White - Front"
+                class="product-img is-visible"
+                data-view="front"
+              />
+              <img
+                src="shirts/close/IMG_5196.png"
+                alt="FTOE Championship Boxy Tee in Bone White - Back"
+                class="product-img"
+                data-view="back"
+              />
+              <img
+                src="assets/IMG_7865.JPG"
+                alt="FTOE Championship Boxy Tee in Bone White - On Model"
+                class="product-img product-img-cover"
+                data-view="model"
+              />
+              <div class="view-switcher" aria-label="Switch garment angle">
+                <button class="view-btn is-active" data-target="front">Front</button>
+                <button class="view-btn" data-target="back">Back</button>
+                <button class="view-btn" data-target="model">On Model</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <h3>Championship Boxy Tee — Bone</h3>
+                <span class="product-tag">Showcase</span>
+              </div>
+              <p class="product-desc">
+                Off-white stone wash heavyweight cotton with deep ink typography. Cut wide through the chest with a clean, slightly cropped boxy drape.
+              </p>
+              <button class="inspect-btn" data-product="bone">Inspect Garment &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Manifesto Section -->
+    <section class="manifesto-section" id="manifesto">
+      <div class="container manifesto-inner">
+        <p class="section-eyebrow">BRAND ETHOS</p>
+        <div class="manifesto-wordmark">
+          <img src="wordmark.png" alt="first time on earth." />
+        </div>
+        <blockquote class="manifesto-quote">
+          Move through life without forcing it. Nobody gets it right on the first try — it’s your first time on earth. Take the losses, keep your composure, and still win the championship.
+        </blockquote>
+        <div class="manifesto-grid">
+          <div class="manifesto-stat">
+            <span class="stat-num">01</span>
+            <span class="stat-label">Debut Capsule</span>
+          </div>
+          <div class="manifesto-stat">
+            <span class="stat-num">02</span>
+            <span class="stat-label">Core Colorways</span>
+          </div>
+          <div class="manifesto-stat">
+            <span class="stat-num">FTOE</span>
+            <span class="stat-label">Boxy Silhouette</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Craft & Garment Details Split -->
+    <section class="details-section" id="details">
+      <div class="container details-grid">
+        <div class="details-media">
+          <img src="assets/IMG_7915.JPG" alt="FTOE models wearing Bone White and Obsidian Black tees" />
+        </div>
+        <div class="details-copy">
+          <p class="section-eyebrow">CONSTRUCTION &amp; FIT</p>
+          <h2 class="section-title">Everyday Ease, Heavyweight Presence.</h2>
+          <p class="details-lead">
+            Designed to sit effortlessly on the shoulders with a relaxed, boxy proportion that pairs with denim, tailored trousers, or loungewear.
+          </p>
+          <ul class="spec-list">
+            <li>
+              <span class="spec-key">Silhouette</span>
+              <span class="spec-val">Relaxed Boxy Drop-Shoulder</span>
+            </li>
+            <li>
+              <span class="spec-key">Collar</span>
+              <span class="spec-val">Structured High-Rib Crewneck</span>
+            </li>
+            <li>
+              <span class="spec-key">Neck Tag</span>
+              <span class="spec-val">Woven FTOE Interior Label</span>
+            </li>
+            <li>
+              <span class="spec-key">Graphics</span>
+              <span class="spec-val">Front Wordmark &amp; Back Championship Print</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lookbook Gallery -->
+    <section class="lookbook-section" id="lookbook">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">CAMPAIGN ARCHIVE</p>
+            <h2 class="section-title">Drop 01 Lookbook</h2>
+          </div>
+          <div class="lookbook-filters" role="tablist" aria-label="Filter lookbook">
+            <button class="lb-filter is-active" data-lb="all">All Frames (30)</button>
+            <button class="lb-filter" data-lb="studio">Studio</button>
+            <button class="lb-filter" data-lb="lounge">Lounge</button>
+            <button class="lb-filter" data-lb="group">Duo &amp; Group</button>
+          </div>
+        </div>
+
+        <div class="lookbook-grid" id="lookbookGrid">
+          <!-- Populated cleanly via script.js so all 17 assets are indexed for the lightbox -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Obsidian Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="LOGO.png" alt="FTOE Logo" class="footer-logo" />
+        <p class="footer-tagline">
+          they act like you can’t lose a few games and still win the championship.
+        </p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Showcase</h4>
+          <a href="#collection">Drop 01 Tees</a>
+          <a href="#lookbook">Lookbook Archive</a>
+          <a href="#manifesto">Brand Ethos</a>
+          <a href="#details">Construction</a>
+        </div>
+        <div>
+          <h4>Status</h4>
+          <span>Archival Preview</span>
+          <span>No Cart / Ordering</span>
+          <span>Season 01</span>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 first time on earth. (FTOE). All rights reserved.</span>
+      <span>Brand Showcase</span>
+    </div>
+  </footer>
+
+  <!-- Garment Detail Modal -->
+  <div class="modal-backdrop" id="garmentModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <div class="modal-body">
+        <div class="modal-gallery">
+          <div class="modal-main-img-wrap">
+            <img id="modalMainImg" src="" alt="" />
+          </div>
+          <div class="modal-thumbs" id="modalThumbs"></div>
+        </div>
+        <div class="modal-info">
+          <p class="section-eyebrow" id="modalEyebrow"></p>
+          <h2 id="modalTitle" class="modal-title"></h2>
+          <p id="modalDesc" class="modal-desc"></p>
+          <div class="modal-specs" id="modalSpecs"></div>
+          <div class="modal-status-box">
+            <span class="status-dot"></span>
+            <span>Showcase Piece Only — Ordering Not Enabled Yet</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lookbook Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lbClose" aria-label="Close lightbox">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lbPrev" aria-label="Previous image">&#8592;</button>
+    <div class="lightbox-stage">
+      <img id="lbImg" src="" alt="" />
+      <p id="lbCaption" class="lightbox-caption"></p>
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lbNext" aria-label="Next image">&#8594;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

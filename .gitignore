@@ -1,0 +1,22 @@
+.DS_Store
+Thumbs.db
+*.heic
+
+# Keep web-optimized close-up shirts; ignore raw 15MB source PNGs
+shirts/*.png
+
+# Ignore unreferenced raw burst shots in other assets; keep curated ones used by the site
+other assets/*
+!other assets/IMG_7828.jpeg
+!other assets/IMG_7829.jpeg
+!other assets/IMG_7840.jpeg
+!other assets/IMG_7841.JPG
+!other assets/IMG_7845.JPG
+!other assets/IMG_7891.JPG
+!other assets/IMG_7898.JPG
+!other assets/IMG_7901.jpeg
+!other assets/IMG_7929.JPG
+!other assets/IMG_7936.JPG
+!other assets/IMG_7938.JPG
+!other assets/IMG_7939.JPG
+!other assets/IMG_7942.JPG
