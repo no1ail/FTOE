@@ -90,7 +90,7 @@ const PRODUCTS = {
     images: [
       { src: 'shirts/close/IMG_5186.png', alt: 'Obsidian Tee Front', cover: false },
       { src: 'shirts/close/IMG_5191.png', alt: 'Obsidian Tee Back', cover: false },
-      { src: 'other assets/IMG_7936.JPG', alt: 'Obsidian Tee Front On Model', cover: true },
+      { src: 'other assets/IMG_7927.JPG', alt: 'Obsidian Tee On Model', cover: true },
       { src: 'assets/IMG_7902.jpeg', alt: 'Obsidian Tee Back On Model', cover: true }
     ],
     specs: [
@@ -107,7 +107,7 @@ const PRODUCTS = {
     images: [
       { src: 'shirts/close/IMG_5193.png', alt: 'Bone Tee Front', cover: false },
       { src: 'shirts/close/IMG_5196.png', alt: 'Bone Tee Back', cover: false },
-      { src: 'assets/IMG_7865.JPG', alt: 'Bone Tee Front On Model', cover: true },
+      { src: 'other assets/IMG_7835.JPG', alt: 'Bone Tee On Model', cover: true },
       { src: 'other assets/IMG_7829.jpeg', alt: 'Bone Tee Back On Model', cover: true }
     ],
     specs: [
