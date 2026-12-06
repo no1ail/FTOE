@@ -5,6 +5,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>first time on earth. (FTOE) — Drop 01 Showcase</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
   <meta name="description"
     content="first time on earth. (FTOE) — Contemporary heavyweight streetwear showcase. Drop 01: they act like you can't lose a few games and still win the championship." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -146,7 +148,7 @@
             <div class="product-info">
               <div class="product-meta">
                 <h3>Championship Boxy Tee — Obsidian</h3>
-                <span class="product-tag">Showcase</span>
+                <span class="product-price">₱799</span>
               </div>
               <p class="product-desc">
                 Heavyweight dropped-shoulder tee featuring the signature <em>first time on earth.</em> chest print and
@@ -175,7 +177,7 @@
             <div class="product-info">
               <div class="product-meta">
                 <h3>Championship Boxy Tee — Bone</h3>
-                <span class="product-tag">Showcase</span>
+                <span class="product-price">₱799</span>
               </div>
               <p class="product-desc">
                 Off-white stone wash heavyweight cotton with deep ink typography. Cut wide through the chest with a
@@ -247,6 +249,57 @@
               <span class="spec-val">Front Wordmark &amp; Back Championship Print</span>
             </li>
           </ul>
+
+          <div class="size-chart-wrap" id="sizing">
+            <div class="size-chart-header">
+              <span class="spec-key">Size Chart</span>
+              <span class="size-unit">Measurements in cm</span>
+            </div>
+            <div class="size-chart-scroll">
+              <table class="size-chart-table" aria-label="Garment size chart">
+                <thead>
+                  <tr>
+                    <th>Size</th>
+                    <th>Sleeve</th>
+                    <th>Length</th>
+                    <th>Width</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Small</td>
+                    <td>18.8 cm</td>
+                    <td>56.6 cm</td>
+                    <td>51.2 cm</td>
+                  </tr>
+                  <tr>
+                    <td>Medium</td>
+                    <td>20.9 cm</td>
+                    <td>58.9 cm</td>
+                    <td>53.5 cm</td>
+                  </tr>
+                  <tr>
+                    <td>Large</td>
+                    <td>21.1 cm</td>
+                    <td>61.1 cm</td>
+                    <td>56.6 cm</td>
+                  </tr>
+                  <tr>
+                    <td>XL</td>
+                    <td>22.5 cm</td>
+                    <td>64.2 cm</td>
+                    <td>60 cm</td>
+                  </tr>
+                  <tr>
+                    <td>2XL</td>
+                    <td>24.2 cm</td>
+                    <td>67.2 cm</td>
+                    <td>61.7 cm</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -319,12 +372,10 @@
         <div class="modal-info">
           <p class="section-eyebrow" id="modalEyebrow"></p>
           <h2 id="modalTitle" class="modal-title"></h2>
+          <p id="modalPrice" class="modal-price"></p>
           <p id="modalDesc" class="modal-desc"></p>
           <div class="modal-specs" id="modalSpecs"></div>
-          <div class="modal-status-box">
-            <span class="status-dot"></span>
-            <span>Showcase Piece Only</span>
-          </div>
+          <div class="modal-size-chart" id="modalSizeChart"></div>
         </div>
       </div>
     </div>

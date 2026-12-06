@@ -82,10 +82,19 @@ filterPills.forEach((pill) => {
 });
 
 // Garment Detail Modal
+const SIZE_CHART = [
+  ['Small', '18.8 cm', '56.6 cm', '51.2 cm'],
+  ['Medium', '20.9 cm', '58.9 cm', '53.5 cm'],
+  ['Large', '21.1 cm', '61.1 cm', '56.6 cm'],
+  ['XL', '22.5 cm', '64.2 cm', '60 cm'],
+  ['2XL', '24.2 cm', '67.2 cm', '61.7 cm']
+];
+
 const PRODUCTS = {
   obsidian: {
     eyebrow: 'DROP 01 / OBSIDIAN BLACK',
     title: 'Championship Boxy Tee — Obsidian',
+    price: '₱799',
     desc: 'Cut in a relaxed, boxy drop-shoulder silhouette with a structured ribbed collar. Features the lowercase "first time on earth." chest print and the italicized championship quote across the upper back.',
     images: [
       { src: 'shirts/close/IMG_5186.png', alt: 'Obsidian Tee Front', cover: false },
@@ -103,6 +112,7 @@ const PRODUCTS = {
   bone: {
     eyebrow: 'DROP 01 / BONE WHITE',
     title: 'Championship Boxy Tee — Bone',
+    price: '₱799',
     desc: 'Stone-washed off-white heavyweight jersey with deep ink typography. Engineered for everyday ease with wide sleeves and a clean cropped drape.',
     images: [
       { src: 'shirts/close/IMG_5193.png', alt: 'Bone Tee Front', cover: false },
@@ -125,8 +135,10 @@ const modalMainImg = document.getElementById('modalMainImg');
 const modalThumbs = document.getElementById('modalThumbs');
 const modalEyebrow = document.getElementById('modalEyebrow');
 const modalTitle = document.getElementById('modalTitle');
+const modalPrice = document.getElementById('modalPrice');
 const modalDesc = document.getElementById('modalDesc');
 const modalSpecs = document.getElementById('modalSpecs');
+const modalSizeChart = document.getElementById('modalSizeChart');
 
 function openGarmentModal(key) {
   const item = PRODUCTS[key];
@@ -134,11 +146,27 @@ function openGarmentModal(key) {
 
   modalEyebrow.textContent = item.eyebrow;
   modalTitle.textContent = item.title;
+  modalPrice.textContent = item.price;
   modalDesc.textContent = item.desc;
 
   modalSpecs.innerHTML = item.specs
     .map(([k, v]) => `<div class="modal-spec-row"><span class="spec-key">${k}</span><span class="spec-val">${v}</span></div>`)
     .join('');
+
+  modalSizeChart.innerHTML = `
+    <div class="size-chart-header">
+      <span class="spec-key">Size Chart</span>
+      <span class="size-unit">cm</span>
+    </div>
+    <table class="size-chart-table size-chart-table-compact" aria-label="Garment size chart">
+      <thead>
+        <tr><th>Size</th><th>Sleeve</th><th>Length</th><th>Width</th></tr>
+      </thead>
+      <tbody>
+        ${SIZE_CHART.map(([s, sl, l, w]) => `<tr><td>${s}</td><td>${sl}</td><td>${l}</td><td>${w}</td></tr>`).join('')}
+      </tbody>
+    </table>
+  `;
 
   modalThumbs.innerHTML = '';
   item.images.forEach((img, idx) => {
