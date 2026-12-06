@@ -229,6 +229,7 @@ a {
 @media (min-width: 769px) {
   .hero-slide:first-child img {
     object-position: center 44%;
+    transform: scale(1.06) translateX(2.2%);
   }
 }
 
